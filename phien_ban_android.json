@@ -1,6 +1,6 @@
 {
-  "phien_ban": "1.1.15",
-  "ma_so": 125,
-  "ghi_chu": "Bản 1.1.15:\n- Thư viện Việt hoá mới có ảnh bìa, tìm kiếm, tải ngay\n- Game có Việt hoá: chữ hiện ngay, đọc nhanh hơn\n- Chỉ cần 1 mã Gemini + 1 mã Groq\n- Máy yếu: giọng đọc nhẹ hơn, không trễ, không bỏ câu\n- Chữ dịch ổn định hơn\n\nTải bản mới trên GitHub: https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest",
+  "phien_ban": "1.1.16",
+  "ma_so": 126,
+  "ghi_chu": "Bản 1.1.16:\n- Dịch toàn màn hình: chữ nghiêng đè khít, tin nhắn dịch liền câu\n- Chữ nghiêng trên TV không còn tràn dài\n- Việt hoá khớp câu chính xác hơn\n- Tự sửa tên nhân vật bị đọc nhầm\n\nTải bản mới trên GitHub: https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest",
   "tai_ve_apk": "https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest"
 }
