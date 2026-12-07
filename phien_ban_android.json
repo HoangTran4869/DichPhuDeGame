@@ -1,6 +1,6 @@
 {
-  "phien_ban": "1.1.16",
-  "ma_so": 126,
-  "ghi_chu": "Bản 1.1.16:\n- Dịch toàn màn hình: chữ nghiêng đè khít, tin nhắn dịch liền câu\n- Chữ nghiêng trên TV không còn tràn dài\n- Việt hoá khớp câu chính xác hơn\n- Tự sửa tên nhân vật bị đọc nhầm\n\nTải bản mới trên GitHub: https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest",
+  "phien_ban": "1.2.0",
+  "ma_so": 127,
+  "ghi_chu": "Bản 1.2.0:\n- Chơi PS5 từ xa qua Internet (có phím ảo)\n- Dịch màn hình: dịch game giả lập, game điện thoại, video\n- Tự chọn vị trí chữ dịch\n- Sửa lỗi báo Tivi cũ\n\nTải bản mới trên GitHub: https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest",
   "tai_ve_apk": "https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest"
 }
