@@ -1,6 +1,6 @@
 {
-  "phien_ban": "1.2.0",
-  "ma_so": 127,
-  "ghi_chu": "Bản 1.2.0:\n- Chơi PS5 từ xa qua Internet (có phím ảo)\n- Dịch màn hình: dịch game giả lập, game điện thoại, video\n- Tự chọn vị trí chữ dịch\n- Sửa lỗi báo Tivi cũ\n\nTải bản mới trên GitHub: https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest",
+  "phien_ban": "1.2.1",
+  "ma_so": 128,
+  "ghi_chu": "Bản 1.2.1:\n- Dịch tự động toàn màn hình (menu, mô tả, nhiệm vụ)\n- Nền \"Trùng nền game\", font Montserrat\n- Clip hướng dẫn sử dụng và cài TV\n- Cần cài lại ứng dụng TV bản mới\n\nTải bản mới trên GitHub: https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest",
   "tai_ve_apk": "https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest"
 }
