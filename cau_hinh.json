@@ -26,6 +26,7 @@
   "lan_doi": 2,
   "so_doan": 5
  },
+ "vien_kinh_tv": "xam_dam",
  "tv_moi": {
   "android": "0.25",
   "lg": "1.1.13",
