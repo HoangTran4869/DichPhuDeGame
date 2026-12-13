@@ -28,8 +28,8 @@
  },
  "vien_kinh_tv": "xam_dam",
  "tv_moi": {
-  "android": "0.25",
-  "lg": "1.1.13",
-  "samsung": "1.0.6"
+  "android": "0.28",
+  "lg": "1.1.15",
+  "samsung": "1.0.8"
  }
 }
