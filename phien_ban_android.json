@@ -1,6 +1,6 @@
 {
-  "phien_ban": "1.2.2",
-  "ma_so": 129,
-  "ghi_chu": "Bản 1.2.2:\n- Phụ đề không nền, font Montserrat có viền kính mờ\n- Dịch đủ ô mô tả khi lướt menu, dịch thanh hướng dẫn nút\n- Bớt bỏ nhầm câu thoại\n- Ứng dụng TV LG / Samsung mới: viền chữ dịu, không chói\n\nTải bản mới trên GitHub: https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest",
+  "phien_ban": "1.2.3",
+  "ma_so": 130,
+  "ghi_chu": "Bản 1.2.3:\n- Dịch toàn màn hình: Dịch tự động (toàn bộ / chọn lọc) hoặc Dịch bằng Mic\n- Dịch chọn lọc: chỉ dịch mô tả, nhiệm vụ, tin nhắn, câu dài\n- Bỏ chữ khoảng cách trên bản đồ, bỏ gợi ý nút lọt vào phụ đề\n- TV cũ: cài lại ngay mà không phải thoát chơi\n\nTải bản mới trên GitHub: https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest",
   "tai_ve_apk": "https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest"
 }
