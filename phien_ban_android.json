@@ -1,6 +1,6 @@
 {
-  "phien_ban": "1.2.3",
-  "ma_so": 130,
-  "ghi_chu": "Bản 1.2.3:\n- Dịch toàn màn hình: Dịch tự động (toàn bộ / chọn lọc) hoặc Dịch bằng Mic\n- Dịch chọn lọc: chỉ dịch mô tả, nhiệm vụ, tin nhắn, câu dài\n- Bỏ chữ khoảng cách trên bản đồ, bỏ gợi ý nút lọt vào phụ đề\n- TV cũ: cài lại ngay mà không phải thoát chơi\n\nTải bản mới trên GitHub: https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest",
+  "phien_ban": "1.2.4",
+  "ma_so": 131,
+  "ghi_chu": "Bản 1.2.4:\n- Phụ đề Việt nằm đúng hàng, làm nhoè chữ Anh (điện thoại và TV)\n- Tắt màn hình thì điện thoại im, vẫn tiếp tục dịch\n- Nối TV và bật Tiếng game: TV và điện thoại cùng đọc\n- Không đọc biển số, lọc thêm chữ rác và số dặm\n- Chơi từ xa đỡ đơ khi mạng kém, hỏi trước khi thoát, cho PS5 nghỉ được\n- Sửa tay cầm PS5 loạn nút và đơ cảm ứng khi dịch màn hình\n- Bảng giọng phân vai có ô tìm tên\nTV LG / Samsung: Bạn cài lại ứng dụng TV để dùng bản mới.\n\nTải bản mới: https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest",
   "tai_ve_apk": "https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest"
 }
