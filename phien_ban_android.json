@@ -1,6 +1,6 @@
 {
-  "phien_ban": "1.2.5",
-  "ma_so": 132,
-  "ghi_chu": "Bản 1.2.5:\n- Chữ Việt nằm đúng chỗ chữ Anh, xoá chữ Anh gốc trên điện thoại và TV\n- Dịch menu nhanh hơn nhiều, trang đã xem hiện lại gần như ngay\n- Sửa sót chữ, chữ quá to trên bản đồ, tin nhắn trong điện thoại game\n- Giữ nguyên biểu tượng nút và mũi tên\n- Chỉnh màu trên TV cho khớp hình game\n\nTải bản mới: https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest",
+  "phien_ban": "1.2.6",
+  "ma_so": 133,
+  "ghi_chu": "Bản 1.2.6:\n- Tin nhắn GTA 6: bảng dịch riêng cạnh điện thoại, dễ đọc hơn\n- Giao diện mới, kết nối PS5 gọn hơn: chỉ nhập mã 8 số ở lần đầu\n- Menu ít bị đọc nhầm thành lời thoại, bớt chữ rác lúc đang chơi\n- Chữ dịch đỡ chớp tắt\n- Sửa lỗi ứng dụng TV Samsung bị treo, mất kết nối\n\nTải bản mới: https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest",
   "tai_ve_apk": "https://github.com/HoangTran4869/DichPhuDeGame-Android/releases/latest"
 }
