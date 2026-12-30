@@ -1,5 +1,5 @@
 {
-  "phien_ban": "2026-11-23b",
+  "phien_ban": "2026-12-30a",
   "games": [
     {
       "ten": "God of War",
@@ -10317,6 +10317,350 @@
           "tu": "Lin Kuei",
           "loai": "Phe phái / Tổ chức",
           "mo_ta": "tổ chức sát thủ Lin Kuei"
+        }
+      ]
+    },
+    {
+      "ten": "Mortal Kombat 11",
+      "nen_tang": "PS4 / PS5 / Xbox / Switch / PC",
+      "phong_cach": "than_thoai",
+      "mo_ta_game": "Game đối kháng, có chế độ cốt truyện. Nữ thần Thời Gian Kronika muốn xoá lịch sử để tạo Kỷ Nguyên Mới, làm quá khứ và hiện tại nhập vào nhau: phiên bản trẻ của nhiều chiến binh gặp chính mình ở hiện tại. Bản mở rộng Aftermath kể tiếp chuyện Shang Tsung, Fujin và Nightwolf đi tìm Vương Miện. Giọng điệu huyền ảo, bạo lực, nhiều khẩu chiến trước trận; lính Đặc nhiệm và Johnny Cage nói kiểu Mỹ hiện đại, hay đùa. Xưng hô gợi ý: thần linh, hoàng tộc, kẻ địch: 'ta' – 'ngươi'; Raiden ↔ Liu Kang/Kung Lao: thầy – trò ('ta' – 'con'); Liu Kang ↔ Kung Lao: bạn thân, 'tôi' – 'cậu'; Liu Kang ↔ Kitana: 'anh' – 'em'; Kotal ↔ Jade: 'anh' – 'em'; Kitana ↔ Jade: 'tôi' – 'cậu'; Cassie ↔ Johnny/Sonya (cả bản trẻ): bố/mẹ – con; Jacqui ↔ Jax: bố – con; Johnny ↔ Sonya: 'anh' – 'em'; Cassie ↔ Jacqui: 'tớ' – 'cậu'; Kano, Kabal: 'tao' – 'mày'; hai phiên bản của cùng một người: 'tôi' – 'cậu'.",
+      "tu": [
+        {
+          "tu": "Raiden",
+          "loai": "Tên nhân vật",
+          "mo_ta": "Thần Sấm bảo hộ Earthrealm; có 2 bản: bản quá khứ điềm đạm, bản hiện tại đã sa ngã (Dark Raiden); nói trang trọng, xưng 'ta'",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Liu Kang",
+          "loai": "Tên nhân vật",
+          "mo_ta": "trẻ; võ sư Thiếu Lâm, học trò của Raiden, yêu Kitana; bản quá khứ chính trực, bản hiện tại là Revenant cai trị Netherrealm",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Kung Lao",
+          "loai": "Tên nhân vật",
+          "mo_ta": "trẻ; võ sư Thiếu Lâm đội mũ có vành sắc, tự tin, thích ganh đua; bạn thân như anh em với Liu Kang",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Kitana",
+          "loai": "Tên nhân vật",
+          "mo_ta": "trẻ; công chúa Edenia, dùng quạt thép; yêu Liu Kang, bạn thân của Jade; điềm tĩnh, quyết đoán",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Jade",
+          "loai": "Tên nhân vật",
+          "mo_ta": "trẻ; vệ sĩ và bạn thân của Kitana, người yêu của Kotal Kahn; điềm đạm",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Johnny Cage",
+          "loai": "Tên nhân vật",
+          "mo_ta": "ngôi sao phim hành động, tự cao, đùa cợt suốt; bố của Cassie; bản trẻ rất ngạo mạn, bản hiện tại chín chắn hơn",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Sonya Blade",
+          "loai": "Tên nhân vật",
+          "mo_ta": "sĩ quan Đặc nhiệm, nghiêm khắc, thẳng thắn; mẹ của Cassie, vợ cũ của Johnny Cage; căm ghét Kano",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Cassie Cage",
+          "loai": "Tên nhân vật",
+          "mo_ta": "trẻ; sĩ quan Đặc nhiệm, con gái Johnny Cage và Sonya; lanh lợi, hay nói đùa; bạn thân của Jacqui",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Jax",
+          "loai": "Tên nhân vật",
+          "mo_ta": "Jax Briggs; quân nhân Đặc nhiệm có tay sắt, bố của Jacqui; bản hiện tại đã lớn tuổi, buồn bã vì mất vợ",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Jacqui Briggs",
+          "loai": "Tên nhân vật",
+          "mo_ta": "trẻ; lính Đặc nhiệm, con gái Jax, bạn thân của Cassie; gan dạ, thương bố",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Scorpion",
+          "loai": "Tên nhân vật",
+          "mo_ta": "Hanzo Hasashi; bản hiện tại là đại sư phụ Shirai Ryu, điềm tĩnh; bản quá khứ là oan hồn lửa đầy thù hận; giữ nguyên câu 'Get over here!' là 'Lại đây!'",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Sub-Zero",
+          "loai": "Tên nhân vật",
+          "mo_ta": "Kuai Liang; đại sư phụ Lin Kuei, dùng băng, nghiêm nghị, trọng danh dự; em trai của Noob Saibot; đồng minh của Hanzo",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Noob Saibot",
+          "loai": "Tên nhân vật",
+          "mo_ta": "Bi-Han, Sub-Zero đời trước, nay là bóng ma; anh trai của Kuai Liang; lạnh lẽo, tàn nhẫn",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Frost",
+          "loai": "Tên nhân vật",
+          "mo_ta": "trẻ; học trò phản bội của Sub-Zero, đã hoá thành người máy; ngạo mạn, hằn học",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Sektor",
+          "loai": "Tên nhân vật",
+          "mo_ta": "ninja người máy, muốn dựng lại Lin Kuei bằng máy móc; giọng máy, lạnh lùng",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Cyrax",
+          "loai": "Tên nhân vật",
+          "mo_ta": "ninja người máy của Lin Kuei; giọng máy",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Kronika",
+          "loai": "Tên nhân vật",
+          "mo_ta": "phản diện chính; nữ thần Thời Gian, mẹ của Cetrion và Shinnok; nói chậm, uy quyền, xưng 'ta'",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Cetrion",
+          "loai": "Tên nhân vật",
+          "mo_ta": "Cổ Thần của sự sống và đức hạnh, con gái Kronika; nói trang nghiêm, xưng 'ta'",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Geras",
+          "loai": "Tên nhân vật",
+          "mo_ta": "thuộc hạ trung thành do Kronika tạo ra, điều khiển cát và thời gian, chết rồi sống lại; trầm, ít cảm xúc",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Shinnok",
+          "loai": "Tên nhân vật",
+          "mo_ta": "Cổ Thần sa ngã, con trai Kronika, cựu chúa tể Netherrealm",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Kotal Kahn",
+          "loai": "Tên nhân vật",
+          "mo_ta": "trung niên; hoàng đế Outworld, chiến binh Osh-Tekk dùng sức mạnh mặt trời; người yêu của Jade; uy nghiêm, xưng 'ta'",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Shao Kahn",
+          "loai": "Tên nhân vật",
+          "mo_ta": "cựu hoàng đế Outworld, bạo chúa khổng lồ dùng búa; hung hăng, khinh người, xưng 'ta'",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Skarlet",
+          "loai": "Tên nhân vật",
+          "mo_ta": "trẻ; nữ pháp sư dùng máu, tuyệt đối trung thành với Shao Kahn; độc ác",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Baraka",
+          "loai": "Tên nhân vật",
+          "mo_ta": "thủ lĩnh tộc Tarkatan, có lưỡi dao ở tay; hung tợn, nói cộc lốc nhưng trọng danh dự của tộc",
+          "gioi": "nam"
+        },
+        {
+          "tu": "The Kollector",
+          "loai": "Tên nhân vật",
+          "mo_ta": "kẻ thu cống phẩm nhiều tay của Shao Kahn; tham lam, nói năng luồn cúi",
+          "gioi": "nam"
+        },
+        {
+          "tu": "D'Vorah",
+          "loai": "Tên nhân vật",
+          "mo_ta": "nữ côn trùng tộc Kytinn; tự gọi mình là 'This One' (dịch 'kẻ này'); lạnh lùng, theo Kronika",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Erron Black",
+          "loai": "Tên nhân vật",
+          "mo_ta": "tay súng miền Tây làm thuê; giọng cao bồi, tỉnh queo, chỉ vì tiền",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Kano",
+          "loai": "Tên nhân vật",
+          "mo_ta": "trùm băng Black Dragon, người Úc; thô lỗ, hay chửi, xưng 'tao', gọi 'mày'; kẻ thù của Sonya",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Kabal",
+          "loai": "Tên nhân vật",
+          "mo_ta": "thành viên Black Dragon, đeo mặt nạ thở, chạy cực nhanh; bất cần, hay châm chọc",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Shang Tsung",
+          "loai": "Tên nhân vật",
+          "mo_ta": "phù thuỷ hút linh hồn, xảo quyệt, lời lẽ lịch sự nhưng đầy ẩn ý; xưng 'ta'",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Fujin",
+          "loai": "Tên nhân vật",
+          "mo_ta": "Thần Gió, em trai của Raiden; ôn hoà, chính trực, xưng 'ta'",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Nightwolf",
+          "loai": "Tên nhân vật",
+          "mo_ta": "pháp sư chiến binh thổ dân tộc Matoka; điềm đạm, trọng tổ tiên",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Sindel",
+          "loai": "Tên nhân vật",
+          "mo_ta": "nữ hoàng Edenia, mẹ của Kitana, có tiếng thét chết người; kiêu ngạo, xưng 'ta'",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Sheeva",
+          "loai": "Tên nhân vật",
+          "mo_ta": "nữ hoàng tộc Shokan bốn tay; thô mạnh, trọng danh dự",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Mileena",
+          "loai": "Tên nhân vật",
+          "mo_ta": "trẻ; bản sao của Kitana mang máu Tarkatan; điên loạn, khát ngôi báu, ghét Kitana",
+          "gioi": "nu"
+        },
+        {
+          "tu": "Rain",
+          "loai": "Tên nhân vật",
+          "mo_ta": "á thần xứ Edenia dùng nước; cực kỳ kiêu căng, tự xưng hoàng tử",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Spawn",
+          "loai": "Tên nhân vật",
+          "mo_ta": "nhân vật khách mời; Al Simmons, chiến binh trở về từ địa ngục; giọng trầm, u ám",
+          "gioi": "nam"
+        },
+        {
+          "tu": "The Joker",
+          "loai": "Tên nhân vật",
+          "mo_ta": "nhân vật khách mời; tên hề tội phạm của Gotham; cười cợt điên loạn, đùa ác",
+          "gioi": "nam"
+        },
+        {
+          "tu": "RoboCop",
+          "loai": "Tên nhân vật",
+          "mo_ta": "nhân vật khách mời; Alex Murphy, cảnh sát người máy; nói ngắn, đều, đúng luật",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Terminator",
+          "loai": "Tên nhân vật",
+          "mo_ta": "nhân vật khách mời; T-800, người máy sát thủ; nói ngắn, vô cảm",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Rambo",
+          "loai": "Tên nhân vật",
+          "mo_ta": "nhân vật khách mời; John Rambo, cựu binh Mỹ; ít nói, gai góc",
+          "gioi": "nam"
+        },
+        {
+          "tu": "Earthrealm",
+          "loai": "Địa danh",
+          "mo_ta": "Thế Giới Trần (Trái Đất)"
+        },
+        {
+          "tu": "Outworld",
+          "loai": "Địa danh",
+          "mo_ta": "Ngoại Giới"
+        },
+        {
+          "tu": "Netherrealm",
+          "loai": "Địa danh",
+          "mo_ta": "Âm Giới (địa ngục)"
+        },
+        {
+          "tu": "Edenia",
+          "loai": "Địa danh",
+          "mo_ta": "quê hương của Kitana, Jade và Sindel, đã bị nhập vào Outworld; giữ nguyên"
+        },
+        {
+          "tu": "Special Forces",
+          "loai": "Phe phái / Tổ chức",
+          "mo_ta": "Lực lượng Đặc nhiệm"
+        },
+        {
+          "tu": "Lin Kuei",
+          "loai": "Phe phái / Tổ chức",
+          "mo_ta": "môn phái sát thủ băng của Sub-Zero; giữ nguyên"
+        },
+        {
+          "tu": "Shirai Ryu",
+          "loai": "Phe phái / Tổ chức",
+          "mo_ta": "môn phái của Scorpion; giữ nguyên"
+        },
+        {
+          "tu": "Black Dragon",
+          "loai": "Phe phái / Tổ chức",
+          "mo_ta": "băng tội phạm Hắc Long của Kano"
+        },
+        {
+          "tu": "Elder Gods",
+          "loai": "Phe phái / Tổ chức",
+          "mo_ta": "các Cổ Thần"
+        },
+        {
+          "tu": "Tarkatan",
+          "loai": "Phe phái / Tổ chức",
+          "mo_ta": "tộc người có răng nhọn và lưỡi dao ở tay, thủ lĩnh là Baraka"
+        },
+        {
+          "tu": "Shokan",
+          "loai": "Phe phái / Tổ chức",
+          "mo_ta": "tộc người bốn tay"
+        },
+        {
+          "tu": "Revenant",
+          "loai": "Thuật ngữ",
+          "mo_ta": "người chết bị hồi sinh thành tay sai tà ác; dịch 'ác hồn'"
+        },
+        {
+          "tu": "Kahn",
+          "loai": "Thuật ngữ",
+          "mo_ta": "danh hiệu hoàng đế Outworld; giữ nguyên 'Kahn'"
+        },
+        {
+          "tu": "Kombat",
+          "loai": "Thuật ngữ",
+          "mo_ta": "cố ý viết K thay C (= Combat), dịch 'giao đấu'; tên giải 'Mortal Kombat' giữ nguyên"
+        },
+        {
+          "tu": "New Era",
+          "loai": "Thuật ngữ",
+          "mo_ta": "Kỷ Nguyên Mới mà Kronika muốn tạo ra"
+        },
+        {
+          "tu": "Fatality",
+          "loai": "Thuật ngữ",
+          "mo_ta": "đòn kết liễu; giữ nguyên 'Fatality'"
+        },
+        {
+          "tu": "Hourglass",
+          "loai": "Vật phẩm",
+          "mo_ta": "Đồng Hồ Cát của Kronika, điều khiển thời gian"
+        },
+        {
+          "tu": "Crown of Souls",
+          "loai": "Vật phẩm",
+          "mo_ta": "Vương Miện Linh Hồn"
         }
       ]
     },
