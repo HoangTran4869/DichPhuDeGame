@@ -4,8 +4,8 @@
 Có bản cho **Windows** (gồm cả chế độ **chơi PS5 dịch trên TV**) và **macOS**.
 
 ## ⬇️ Tải ứng dụng
-- **🪟 Windows 10/11 — v5.0.1:** [bấm vào đây](https://github.com/HoangTran4869/DichPhuDeGame/releases/tag/v5.0.1) → chọn file `DichPhuDeGame_Windows_Setup_v5.0.1.exe` (khoảng 225 MB)
-- **📺 Ứng dụng TV (Android TV / Google TV):** cùng trang trên → file `DichGameTV.apk`, hoặc ứng dụng **Downloader** trên TV nhập mã **1314378**
+- **🪟 Windows 10/11 — v5.1:** [bấm vào đây](https://github.com/HoangTran4869/DichPhuDeGame/releases/tag/V5.1) → chọn file `DichPhuDeGame_Windows_Setup_v5.1.exe` (khoảng 242 MB)
+- **📺 Ứng dụng TV (Android TV / Google TV):** mở ứng dụng **Downloader** trên TV, nhập mã **1314378**
 - **🍎 macOS (chip Apple M1 trở lên) — v4.8:** [bấm vào đây](https://github.com/HoangTran4869/DichPhuDeGame/releases/tag/v4.8) → chọn file `DichPhuDeGame_MacOS_v4.8.dmg`
 
 ---
@@ -30,7 +30,16 @@ Có bản cho **Windows** (gồm cả chế độ **chơi PS5 dịch trên TV**)
 - Mở Ứng dụng lúc Windows chưa nạp xong giọng đọc → Ứng dụng tự tìm lại giọng, không phải mở lại.
 - Game để **Fullscreen độc quyền** (Exclusive Fullscreen) bị thu nhỏ khi chữ đè hiện lên → Ứng dụng tự nhận ra, tạm tắt chữ đè và hướng dẫn chuyển sang **Borderless**.
 
-### ✨ v5.0.1 (mới)
+### ✨ v5.1 (mới)
+- **🎬 Phụ đề kiểu mới:** xoá chữ Anh rồi đặt chữ Việt vào đúng chỗ. Ai quen kiểu cũ vẫn chọn lại được trong ⚙️ Cài đặt.
+- **🔍 Dịch toàn màn hình tự động:** menu, nhiệm vụ, hướng dẫn tự dịch đúng chỗ, giữ nguyên hình nút bấm. Trang đã dịch mở lại là hiện ngay. Với PS5 và capture card thì bật sẵn; game trên máy tính thì bật trong ⚙️ Cài đặt → **Dịch toàn màn hình**.
+- **📱 GTA VI:** có bảng dịch tin nhắn điện thoại, cuộn theo tin trong game. Tên địa danh giữ nguyên tiếng Anh cho dễ tìm đường.
+- **🎙 Thêm 4 giọng đọc:** Lê Ngọc Ngạn, Mai Phương, Hồng Tuyến, Ngọc Huyền. Xếp thứ tự giọng bằng nút ▲ ▼, xoá được giọng không dùng. *(Nguồn giọng: Cộng đồng chia sẻ miễn phí.)*
+- **🎨 Giao diện mới** cho màn hình mở đầu, cửa sổ chính và Cài đặt.
+- **📺 Chơi trên TV:** chữ dịch trên TV cũng theo kiểu mới, có bảng **Chỉnh màu** cho khớp màu TV. Cần cập nhật cả ứng dụng TV: **Android TV 0.31 · LG 1.2.6 · Samsung 1.2.6**.
+- **🎥 Livestream:** chế độ Stream dùng được phụ đề và dịch toàn màn hình kiểu mới.
+
+### ✨ v5.0.1
 - **📺 Sửa:** nút **Cài lên TV LG / TV Samsung** cài đúng bản app TV mới (**LG 1.1.10**, **Samsung 1.0.3** – chữ dịch nghiêng theo chữ gốc). Bản 5.0 cài nhầm bản cũ và nhắc cập nhật mỗi lần mở.
 
 ### ✨ v5.0
@@ -272,7 +281,7 @@ Có bản cho **Windows** (gồm cả chế độ **chơi PS5 dịch trên TV**)
 - Chế độ **📺 Chơi PS5 trên TV**: cần TV **Android TV / Google TV** (cài ứng dụng Dịch Game TV) và 2 tài khoản PSN trên PS5.
 
 ### Cài đặt
-1. Bấm đúp file **DichPhuDeGame_Windows_Setup_v5.0.1.exe**.
+1. Bấm đúp file **DichPhuDeGame_Windows_Setup_v5.1.exe**.
 2. Nếu Windows hiện màn hình xanh **"Windows protected your PC"**: bấm **More info** → **Run anyway**.
    (Windows cảnh báo vì ứng dụng chưa mua chứng chỉ, chỉ cần làm 1 lần.)
 3. Bấm **Next** → **Install**, xong bấm **Finish** là ứng dụng mở lên. Trên Desktop có biểu tượng app.
